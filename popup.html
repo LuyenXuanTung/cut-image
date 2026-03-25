@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Cắt Ảnh 3x3</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Cắt Ảnh 3x3</h2>
+    <div class="upload-area" id="uploadArea">
+      <p>Kéo thả ảnh, click, hoặc nhấn Ctrl+V để dán ảnh (3x3)</p>
+      <input type="file" id="imageInput" accept="image/*">
+    </div>
+    
+    <div id="previewContainer" style="display: none;">
+      <img id="preview" alt="Preview">
+    </div>
+
+    <div class="folder-group">
+      <button id="selectFolderBtn" class="btn-secondary">Chọn thư mục lưu</button>
+      <div id="folderName">Mặc định: Thư mục Downloads</div>
+    </div>
+
+    <button id="cutBtn" disabled>Cắt & Lưu 9 Ảnh</button>
+    <div id="status"></div>
+    <button id="openFolderBtn" style="display: none; background-color: #27ae60; color: #fff; margin-top: 10px; padding: 10px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-weight: bold; font-size: 14px; transition: background-color 0.2s;">Mở thư mục hiển thị ảnh</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

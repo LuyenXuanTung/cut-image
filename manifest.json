@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "3x3 Image Cutter",
+  "version": "1.0",
+  "description": "Cắt ảnh 3x3 thành 9 nhỏ và lưu về máy.",
+  "permissions": [
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Cắt Ảnh"
+  }
+}
